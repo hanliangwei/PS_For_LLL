@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>孕期日历 · 从 19 周到预产期</title>
+<title>孕期日历 · 从 18 周到预产期</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
 
@@ -167,7 +167,7 @@
 
   <header class="hero">
     <div class="kicker" id="kicker"></div>
-    <h1><span class="n" id="hw">19</span>周<span class="n s" id="hd">+0</span>天</h1>
+    <h1><span class="n" id="hw">18</span>周<span class="n s" id="hd">+0</span>天</h1>
     <div class="stats">
       <span id="stDays"></span>
       <span id="stLeft"></span>
@@ -197,8 +197,8 @@
 <script>
 (function () {
   /* ====== 基准数据（只依赖末次月经日，其余全部按系统时间推算） ====== */
-  const LMP      = new Date(2026, 5, 9);   // 2026-06-09，对应 2026-10-20 = 19周+0天
-  const START_GA = 19 * 7;                 // 日历起点：19周+0天（133 天）
+  const LMP      = new Date(2026, 5, 9);   // 2026-06-09
+  const START_GA = 18 * 7;                 // 日历起点：18周+0天（126 天）
   const TOTAL_GA = 40 * 7;                 // 预产期：280 天
   const DAY      = 86400000;
 
